@@ -1,0 +1,5 @@
+{
+  "framework": "vite",
+  "buildCommand": "echo 'export default {}' > vite.demo.config.mjs && vite build --config vite.demo.config.mjs --outDir dist-demo",
+  "outputDirectory": "dist-demo"
+}
