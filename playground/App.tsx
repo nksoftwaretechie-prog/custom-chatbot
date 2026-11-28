@@ -19,9 +19,9 @@ const ACCENT_PRESETS = [
 ];
 
 const INSTALL_COMMANDS = {
-  npm: 'npm install customchatbot',
-  pnpm: 'pnpm add customchatbot',
-  yarn: 'yarn add customchatbot',
+  npm: 'npm install @naveenkumar-developer/custom-chatbot',
+  pnpm: 'pnpm add @naveenkumar-developer/custom-chatbot',
+  yarn: 'yarn add @naveenkumar-developer/custom-chatbot',
 } as const;
 
 type PackageManager = keyof typeof INSTALL_COMMANDS;
@@ -31,7 +31,7 @@ const DOC_RESPONSES: PredefinedResponse[] = [
   {
     match: ['install', 'setup', 'start', 'import', 'npm'],
     reply:
-      "1) Run: npm install customchatbot\n2) Import the widget and CSS:\nimport { ChatbotWidget } from 'customchatbot';\nimport 'customchatbot/style.css';\n3) Render <ChatbotWidget responses={[...]} /> anywhere in your React app.",
+      "1) Run: npm install @naveenkumar-developer/custom-chatbot\n2) Import the widget and CSS:\nimport { ChatbotWidget } from '@naveenkumar-developer/custom-chatbot';\nimport '@naveenkumar-developer/custom-chatbot/style.css';\n3) Render <ChatbotWidget responses={[...]} /> anywhere in your React app.",
   },
   {
     match: ['work', 'strategy', 'flow', 'fallback', 'local-first', 'api-first'],
@@ -67,8 +67,8 @@ const DOC_RESPONSES: PredefinedResponse[] = [
   },
 ];
 
-const QUICK_START_CODE = `import { ChatbotWidget } from 'customchatbot';
-import 'customchatbot/style.css';
+const QUICK_START_CODE = `import { ChatbotWidget } from '@naveenkumar-developer/custom-chatbot';
+import '@naveenkumar-developer/custom-chatbot/style.css';
 
 export function App() {
   return (
@@ -126,8 +126,8 @@ const CUSTOM_ONSEND_CODE = `<ChatbotWidget
 />`;
 
 const THEME_AND_HEADLESS_CODE = `import type { CSSProperties } from 'react';
-import { ChatbotWidget, useChat } from 'customchatbot';
-import 'customchatbot/style.css';
+import { ChatbotWidget, useChat } from '@naveenkumar-developer/custom-chatbot';
+import '@naveenkumar-developer/custom-chatbot/style.css';
 
 // 1. Override CSS tokens on any widget instance
 const brandStyle = {
