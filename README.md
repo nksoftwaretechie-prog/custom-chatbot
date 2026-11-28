@@ -18,21 +18,21 @@ A lightweight, themeable React chatbot widget library with predefined local repl
 ## Installation
 
 ```bash
-npm install @naveenkumar-developer/custom-chatbot
+npm install custom-chatbot
 ```
 
 Import the component and stylesheet in your app:
 
 ```tsx
-import { ChatbotWidget } from '@naveenkumar-developer/custom-chatbot';
-import '@naveenkumar-developer/custom-chatbot/style.css';
+import { ChatbotWidget } from 'custom-chatbot';
+import 'custom-chatbot/style.css';
 ```
 
 ## Quick Start
 
 ```tsx
-import { ChatbotWidget } from '@naveenkumar-developer/custom-chatbot';
-import '@naveenkumar-developer/custom-chatbot/style.css';
+import { ChatbotWidget } from 'custom-chatbot';
+import 'custom-chatbot/style.css';
 
 export function App() {
   return (
@@ -91,7 +91,7 @@ By default, `POST` sends `{ message, history }` and extracts the reply from `rep
 Build your own UI while reusing reply resolution, typing state, abort handling, and reset:
 
 ```tsx
-import { useChat } from '@naveenkumar-developer/custom-chatbot';
+import { useChat } from 'custom-chatbot';
 
 function CustomChat() {
   const { messages, isTyping, send, reset } = useChat({
