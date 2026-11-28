@@ -1,5 +1,5 @@
 {
-  "name": "custom-chatbot",
+  "name": "nk-chatbot",
   "version": "0.1.0",
   "description": "A lightweight, themeable, zero-dependency React chatbot widget with predefined replies, HTTP API adapter, and headless hook.",
   "keywords": [
