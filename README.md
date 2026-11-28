@@ -1,5 +1,7 @@
 # CustomChatbot
 
+**[Try the Live Playground](https://custom-chatbot-mocha.vercel.app)**
+
 A lightweight, themeable React chatbot widget library with predefined local replies, a built-in HTTP adapter, custom async handlers, draggable placement, and a headless `useChat` hook.
 
 ## Features
